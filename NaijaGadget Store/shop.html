@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Shop the latest gadgets at NaijaGadgets — phones, laptops, accessories and more."
+    />
+    <title>Shop | NaijaGadgets</title>
+
+    <link rel="icon" type="image/png" sizes="32x32" href="Images/favicon.png" />
+    <link rel="stylesheet" href="shop.css" />
+  </head>
+  <body>
+    <section class="shop-section" id="shop">
+      <div class="shop-container">
+        <!-- ── SIDEBAR ── -->
+        <aside class="shop-sidebar">
+          <h3>Filter</h3>
+
+          <div class="filter-group">
+            <h4>Category</h4>
+            <label><input type="checkbox" /> Phones</label>
+            <label><input type="checkbox" /> Laptops</label>
+            <label><input type="checkbox" /> Smart Watches</label>
+            <label><input type="checkbox" /> Headphones</label>
+            <label><input type="checkbox" /> Accessories</label>
+          </div>
+
+          <div class="filter-group">
+            <h4>Price Range</h4>
+            <label><input type="checkbox" /> Under ₦200,000</label>
+            <label><input type="checkbox" /> ₦200,000 – ₦500,000</label>
+            <label><input type="checkbox" /> ₦500,000 – ₦1,000,000</label>
+            <label><input type="checkbox" /> Above ₦1,000,000</label>
+          </div>
+        </aside>
+
+        <!-- ── PRODUCTS AREA ── -->
+        <div class="shop-products">
+          <div class="shop-topbar">
+            <h2>Shop <span>Gadgets</span></h2>
+
+            <!-- ── SEARCH ── -->
+            <div class="search-container">
+              <input
+                type="search"
+                id="product-search"
+                placeholder="Search products..."
+                aria-label="Search products"
+              />
+              <svg
+                class="search-icon"
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+            </div>
+
+            <select>
+              <option>Sort By</option>
+              <option>Price: Low to High</option>
+              <option>Price: High to Low</option>
+              <option>Most Popular</option>
+              <option>Top Rated</option>
+            </select>
+          </div>
+
+          <!-- No results message -->
+          <p class="search-empty" id="search-empty" style="display: none">
+            No products match your search.
+          </p>
+
+          <div class="shop-grid">
+            <!-- Card 1 -->
+            <div class="shop-card">
+              <div class="shop-card__img-wrap">
+                <picture>
+                  <source srcset="Images/Iphone 12.webp" type="image/webp" />
+                  <img
+                    src="Images/Iphone 12.jpg"
+                    alt="iPhone 12"
+                    fetchpriority="high"
+                  />
+                </picture>
+                <span class="shop-card__badge new">New</span>
+                <button class="shop-card__wish" aria-label="Wishlist">♡</button>
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__category">Phones</span>
+                <h3 class="shop-card__name">iPhone 12</h3>
+                <div class="shop-card__stars">
+                  <span class="stars">★★★★★</span>
+                  <span>(128)</span>
+                </div>
+                <div class="shop-card__price-row">
+                  <div>
+                    <span class="shop-card__price">₦450,000</span>
+                  </div>
+                  <button class="shop-card__btn">🛒 Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="shop-card">
+              <div class="shop-card__img-wrap">
+                <picture>
+                  <source
+                    srcset="Images/MacBook Pro 14” and 16”.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="Images/MacBook Pro 14” and 16”.jpg"
+                    alt="MacBook Pro 14 and 16 inch"
+                    loading="lazy"
+                  />
+                </picture>
+                <span class="shop-card__badge hot">Hot</span>
+                <button class="shop-card__wish" aria-label="Wishlist">♡</button>
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__category">Laptops</span>
+                <h3 class="shop-card__name">MacBook Pro 14" &amp; 16"</h3>
+                <div class="shop-card__stars">
+                  <span class="stars">★★★★★</span>
+                  <span>(94)</span>
+                </div>
+                <div class="shop-card__price-row">
+                  <div>
+                    <span class="shop-card__price">₦5,650,000</span>
+                  </div>
+                  <button class="shop-card__btn">🛒 Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="shop-card">
+              <div class="shop-card__img-wrap">
+                <picture>
+                  <source srcset="Images/AirPods Max.webp" type="image/webp" />
+                  <img
+                    src="Images/AirPods Max.jpg"
+                    alt="AirPods Max"
+                    loading="lazy"
+                  />
+                </picture>
+                <button class="shop-card__wish" aria-label="Wishlist">♡</button>
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__category">Headphones</span>
+                <h3 class="shop-card__name">AirPods Max</h3>
+                <div class="shop-card__stars">
+                  <span class="stars">★★★★☆</span>
+                  <span>(76)</span>
+                </div>
+                <div class="shop-card__price-row">
+                  <div>
+                    <span class="shop-card__price">₦950,000</span>
+                  </div>
+                  <button class="shop-card__btn">🛒 Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="shop-card">
+              <div class="shop-card__img-wrap">
+                <picture>
+                  <source
+                    srcset="Images/Iphone 17 pro max.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="Images/Iphone 17 pro max.jpg"
+                    alt="iPhone 17 Pro Max"
+                    loading="lazy"
+                  />
+                </picture>
+                <span class="shop-card__badge new">New</span>
+                <button class="shop-card__wish" aria-label="Wishlist">♡</button>
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__category">Phones</span>
+                <h3 class="shop-card__name">iPhone 17 Pro Max</h3>
+                <div class="shop-card__stars">
+                  <span class="stars">★★★★★</span>
+                  <span>(211)</span>
+                </div>
+                <div class="shop-card__price-row">
+                  <div>
+                    <span class="shop-card__price">₦3,650,000</span>
+                  </div>
+                  <button class="shop-card__btn">🛒 Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="shop-card">
+              <div class="shop-card__img-wrap">
+                <picture>
+                  <source
+                    srcset="Images/AirPods Pro 3.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="Images/AirPods Pro 3.jpg"
+                    alt="AirPods Pro 3"
+                    loading="lazy"
+                  />
+                </picture>
+                <span class="shop-card__badge sale">Sale</span>
+                <button class="shop-card__wish" aria-label="Wishlist">♡</button>
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__category">Headphones</span>
+                <h3 class="shop-card__name">AirPods Pro 3</h3>
+                <div class="shop-card__stars">
+                  <span class="stars">★★★★★</span>
+                  <span>(183)</span>
+                </div>
+                <div class="shop-card__price-row">
+                  <div>
+                    <span class="shop-card__price">₦499,000</span>
+                    <span class="shop-card__price-old">₦560,000</span>
+                  </div>
+                  <button class="shop-card__btn">🛒 Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="shop-card">
+              <div class="shop-card__img-wrap">
+                <picture>
+                  <source srcset="Images/AirPods 4.webp" type="image/webp" />
+                  <img
+                    src="Images/AirPods 4.jpg"
+                    alt="AirPods 4"
+                    loading="lazy"
+                  />
+                </picture>
+                <button class="shop-card__wish" aria-label="Wishlist">♡</button>
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__category">Headphones</span>
+                <h3 class="shop-card__name">AirPods 4</h3>
+                <div class="shop-card__stars">
+                  <span class="stars">★★★★☆</span>
+                  <span>(57)</span>
+                </div>
+                <div class="shop-card__price-row">
+                  <div>
+                    <span class="shop-card__price">₦256,000</span>
+                  </div>
+                  <button class="shop-card__btn">🛒 Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 7 -->
+            <div class="shop-card">
+              <div class="shop-card__img-wrap">
+                <picture>
+                  <source srcset="Images/iphone_air.webp" type="image/webp" />
+                  <img
+                    src="Images/iphone_air.jpg"
+                    alt="iPhone Air"
+                    loading="lazy"
+                  />
+                </picture>
+                <span class="shop-card__badge new">New</span>
+                <button class="shop-card__wish" aria-label="Wishlist">♡</button>
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__category">Phones</span>
+                <h3 class="shop-card__name">iPhone Air</h3>
+                <div class="shop-card__stars">
+                  <span class="stars">★★★★★</span>
+                  <span>(39)</span>
+                </div>
+                <div class="shop-card__price-row">
+                  <div>
+                    <span class="shop-card__price">₦2,700,000</span>
+                  </div>
+                  <button class="shop-card__btn">🛒 Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 8 -->
+            <div class="shop-card">
+              <div class="shop-card__img-wrap">
+                <picture>
+                  <source srcset="Images/Iphone 13.webp" type="image/webp" />
+                  <img
+                    src="Images/Iphone 13.jpg"
+                    alt="iPhone 13"
+                    loading="lazy"
+                  />
+                </picture>
+                <span class="shop-card__badge sale">Sale</span>
+                <button class="shop-card__wish" aria-label="Wishlist">♡</button>
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__category">Phones</span>
+                <h3 class="shop-card__name">iPhone 13</h3>
+                <div class="shop-card__stars">
+                  <span class="stars">★★★★☆</span>
+                  <span>(302)</span>
+                </div>
+                <div class="shop-card__price-row">
+                  <div>
+                    <span class="shop-card__price">₦650,000</span>
+                    <span class="shop-card__price-old">₦750,000</span>
+                  </div>
+                  <button class="shop-card__btn">🛒 Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 9 -->
+            <div class="shop-card">
+              <div class="shop-card__img-wrap">
+                <picture>
+                  <source srcset="Images/Macbook pro.webp" type="image/webp" />
+                  <img
+                    src="Images/Macbook pro.jpg"
+                    alt="MacBook Pro"
+                    loading="lazy"
+                  />
+                </picture>
+                <span class="shop-card__badge sale">Sale</span>
+                <button class="shop-card__wish" aria-label="Wishlist">♡</button>
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__category">Laptops</span>
+                <h3 class="shop-card__name">MacBook Pro</h3>
+                <div class="shop-card__stars">
+                  <span class="stars">★★★★☆</span>
+                  <span>(102)</span>
+                </div>
+                <div class="shop-card__price-row">
+                  <div>
+                    <span class="shop-card__price">₦2,650,000</span>
+                    <span class="shop-card__price-old">₦2,850,000</span>
+                  </div>
+                  <button class="shop-card__btn">🛒 Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 10 -->
+            <div class="shop-card">
+              <div class="shop-card__img-wrap">
+                <picture>
+                  <source srcset="Images/Iphone 16.webp" type="image/webp" />
+                  <img
+                    src="Images/Iphone 16.jpg"
+                    alt="iPhone 16"
+                    loading="lazy"
+                  />
+                </picture>
+                <span class="shop-card__badge new">New</span>
+                <button class="shop-card__wish" aria-label="Wishlist">♡</button>
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__category">Phones</span>
+                <h3 class="shop-card__name">iPhone 16</h3>
+                <div class="shop-card__stars">
+                  <span class="stars">★★★★☆</span>
+                  <span>(174)</span>
+                </div>
+                <div class="shop-card__price-row">
+                  <div>
+                    <span class="shop-card__price">₦650,000</span>
+                  </div>
+                  <button class="shop-card__btn">🛒 Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 11 -->
+            <div class="shop-card">
+              <div class="shop-card__img-wrap">
+                <picture>
+                  <source
+                    srcset="Images/Apple Watch Series 11.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="Images/Apple Watch Series 11.png"
+                    alt="Apple Watch Series 11"
+                    loading="lazy"
+                  />
+                </picture>
+                <span class="shop-card__badge new">New</span>
+                <button class="shop-card__wish" aria-label="Wishlist">♡</button>
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__category">Watches</span>
+                <h3 class="shop-card__name">Apple Watch Series 11</h3>
+                <div class="shop-card__stars">
+                  <span class="stars">★★★★☆</span>
+                  <span>(223)</span>
+                </div>
+                <div class="shop-card__price-row">
+                  <div>
+                    <span class="shop-card__price">₦564,000</span>
+                  </div>
+                  <button class="shop-card__btn">🛒 Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 12 -->
+            <div class="shop-card">
+              <div class="shop-card__img-wrap">
+                <picture>
+                  <source
+                    srcset="Images/Apple Watch Ultra 3.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="Images/Apple Watch Ultra 3.png"
+                    alt="Apple Watch Ultra 3"
+                    loading="lazy"
+                  />
+                </picture>
+                <span class="shop-card__badge sale">Sale</span>
+                <button class="shop-card__wish" aria-label="Wishlist">♡</button>
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__category">Watches</span>
+                <h3 class="shop-card__name">Apple Watch Ultra 3</h3>
+                <div class="shop-card__stars">
+                  <span class="stars">★★★★☆</span>
+                  <span>(29)</span>
+                </div>
+                <div class="shop-card__price-row">
+                  <div>
+                    <span class="shop-card__price">₦950,000</span>
+                    <span class="shop-card__price-old">₦1,110,000</span>
+                  </div>
+                  <button class="shop-card__btn">🛒 Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 13 -->
+            <div class="shop-card">
+              <div class="shop-card__img-wrap">
+                <picture>
+                  <source
+                    srcset="Images/Apple Watch SE 3.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="Images/Apple Watch SE 3.png"
+                    alt="Apple Watch SE 3"
+                    loading="lazy"
+                  />
+                </picture>
+                <span class="shop-card__badge new">New</span>
+                <button class="shop-card__wish" aria-label="Wishlist">♡</button>
+              </div>
+              <div class="shop-card__body">
+                <span class="shop-card__category">Watches</span>
+                <h3 class="shop-card__name">Apple Watch SE 3</h3>
+                <div class="shop-card__stars">
+                  <span class="stars">★★★★☆</span>
+                  <span>(82)</span>
+                </div>
+                <div class="shop-card__price-row">
+                  <div>
+                    <span class="shop-card__price">₦360,000</span>
+                  </div>
+                  <button class="shop-card__btn">🛒 Add</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- /.shop-grid -->
+        </div>
+        <!-- /.shop-products -->
+      </div>
+      <!-- /.shop-container -->
+    </section>
+    <script defer src="shop.js"></script>
+  </body>
+</html>

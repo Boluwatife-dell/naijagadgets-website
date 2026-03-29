@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="NaijaGadgets offers premium gadgets, smart accessories, and quality tech at unbeatable prices. Fast delivery, trusted service, and the latest devices in one place."
+    />
+    <meta
+      name="google-site-verification"
+      content="taLw_qL6zDgRtdoRSY42H9KPEeONxs1bH1Drk_XdaTA"
+    />
+    <title>NaijaGadgets | Premium Gadgets & Smart Accessories</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="Images/favicon.png" />
+
+    <!-- Preconnect for fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Google Fonts — non-blocking -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
+
+    <!-- Critical CSS first, non-critical deferred -->
+    <link rel="stylesheet" href="main.css" />
+
+    <link
+      rel="stylesheet"
+      href="shop.css"
+      media="print"
+      onload="this.media='all'"
+    />
+
+    <link rel="preconnect" href="https://unpkg.com" crossorigin />
+    <link rel="dns-prefetch" href="https://unpkg.com" />
+
+    <!-- LCP image preload with high priority -->
+    <link
+      rel="preload"
+      as="image"
+      href="Images/kadyn-pierce-Tk5bXox6jMI-unsplash.webp"
+      fetchpriority="high"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div>
+        <picture>
+          <source
+            srcset="Images/Naija Gadgets logo design.webp"
+            type="image/webp"
+          />
+          <img
+            src="Images/Naija Gadgets logo design.png"
+            alt="logo of NaijaGadgets"
+            class="logo"
+            width="113"
+            height="113"
+          />
+        </picture>
+      </div>
+
+      <nav class="nav">
+        <a href="#home" class="header-nav">Home</a>
+        <a
+          href="about.html"
+          class="header-nav"
+          target="_blank"
+          rel="noopener noreferrer"
+          >About</a
+        >
+        <a
+          href="shop.html"
+          class="header-nav"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Shop</a
+        >
+        <a href="#products" class="header-nav">Products</a>
+        <a href="#contact" class="header-nav">Contact</a>
+      </nav>
+
+      <!-- Ionicon Hamburger -->
+      <div class="menu-toggle">
+        <ion-icon class="icon-mobile-nav" name="menu-outline"></ion-icon>
+        <ion-icon class="icon-mobile-nav" name="close-outline"></ion-icon>
+      </div>
+    </header>
+    <main>
+      <section class="hero-section" id="home">
+        <div class="hero-content">
+          <h1 class="heading">
+            Latest Gadgets in Nigeria at Affordable Prices
+          </h1>
+          <p class="sub-heading">
+            Shop quality phones, laptops, accessories and smart devices with
+            fast delivery nationwide.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="shop.html" class="btn-primary">Shop Now</a>
+            <a href="#products" class="btn-secondary"> View Products </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="features-section reveal">
+        <div class="features-container">
+          <h2>Why Choose NaijaGadgets?</h2>
+
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="icon">🚚</div>
+              <h3>Fast Delivery</h3>
+              <p>We deliver nationwide across Nigeria quickly and safely.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="icon">💳</div>
+              <h3>Secure Payment</h3>
+              <p>
+                100% safe and secure payment methods for your peace of mind.
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <div class="icon">🛡️</div>
+              <h3>Warranty Guaranteed</h3>
+              <p>All our gadgets come with verified manufacturer warranty.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="icon">📞</div>
+              <h3>24/7 Support</h3>
+              <p>Our support team is always ready to help you anytime.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-section reveal">
+        <div class="stats-container">
+          <div class="stat-box">
+            <h2>5,000+</h2>
+            <p>Happy Customers</p>
+          </div>
+
+          <div class="stat-box">
+            <h2>10,000+</h2>
+            <p>Products Sold</p>
+          </div>
+
+          <div class="stat-box">
+            <h2>98%</h2>
+            <p>Customer Satisfaction</p>
+          </div>
+
+          <div class="stat-box">
+            <h2>5+</h2>
+            <p>Years Experience</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="products-section container reveal" id="products">
+        <h2 class="product-header">Featured Products</h2>
+
+        <!-- Search -->
+        <div class="search-box">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search products..."
+          />
+        </div>
+
+        <!-- Segmented Navigation -->
+
+        <div class="segment-nav">
+          <button class="segment-btn active" data-category="all">All</button>
+          <button class="segment-btn" data-category="phones">Phones</button>
+          <button class="segment-btn" data-category="laptops">Laptops</button>
+          <button class="segment-btn" data-category="watch">
+            Smart Watches
+          </button>
+          <button class="segment-btn" data-category="audio">Headphones</button>
+        </div>
+
+        <div class="product-grid">
+          <div class="product-card phones">
+            <picture>
+              <source srcset="Images/Iphone 12.webp" type="image/webp" />
+              <img
+                src="Images/Iphone 12.jpg"
+                alt="picture of an iPhone 12"
+                width="267"
+                height="178"
+              />
+            </picture>
+            <div class="product-info">
+              <h3>IPhone 12</h3>
+              <p><strong>₦</strong>450,000</p>
+            </div>
+            <div class="product-btns">
+              <button class="cart-btn">Add to cart🛒</button>
+            </div>
+          </div>
+
+          <div class="product-card laptops">
+            <picture>
+              <source
+                srcset="Images/MacBook Pro 14” and 16”.webp"
+                type="image/webp"
+              />
+              <img
+                src="Images/MacBook Pro 14” and 16”.jpg"
+                alt="MacBook Pro 14 and 16 inch"
+                width="302"
+                height="220"
+                style="aspect-ratio: 302/220"
+                loading="lazy"
+              />
+            </picture>
+            <div class="product-info">
+              <h3>MacBook Pro 14” and 16”</h3>
+              <p><strong>₦</strong>5,650,000</p>
+            </div>
+            <div class="product-btns">
+              <button class="cart-btn">Add to cart🛒</button>
+            </div>
+          </div>
+
+          <div class="product-card audio">
+            <picture>
+              <source srcset="Images/Airpods Max.webp" type="image/webp" />
+              <img
+                src="Images/AirPods Max.jpg"
+                alt="Airpods Max"
+                width="302"
+                height="220"
+                style="aspect-ratio: 302/220"
+                loading="lazy"
+              />
+            </picture>
+            <div class="product-info">
+              <h3>Airpods Max</h3>
+              <p><strong>₦</strong>950,000</p>
+            </div>
+            <div class="product-btns">
+              <button class="cart-btn">Add to cart🛒</button>
+            </div>
+          </div>
+
+          <div class="product-card phones">
+            <picture>
+              <source
+                srcset="Images/Iphone 17 pro max.webp"
+                type="image/webp"
+              />
+              <img
+                src="Images/Iphone 17 pro max.jpg"
+                alt="Iphone 17 Pro Max"
+                width="302"
+                height="220"
+                style="aspect-ratio: 302/220"
+                loading="lazy"
+              />
+            </picture>
+            <div class="product-info">
+              <h3>iPhone 17 Pro Max</h3>
+              <p><strong>₦</strong>3,650,000</p>
+            </div>
+            <div class="product-btns">
+              <button class="cart-btn">Add to cart🛒</button>
+            </div>
+          </div>
+
+          <div class="product-card audio">
+            <picture>
+              <source srcset="Images/AirPods Pro 3.webp" type="image/webp" />
+              <img
+                src="Images/AirPods Pro 3.jpg"
+                alt="AirPods Pro 3"
+                width="302"
+                height="220"
+                style="aspect-ratio: 302/220"
+                loading="lazy"
+              />
+            </picture>
+            <div class="product-info">
+              <h3>AirPods Pro 3</h3>
+              <p><strong>₦</strong>499,000</p>
+            </div>
+            <div class="product-btns">
+              <button class="cart-btn">Add to cart🛒</button>
+            </div>
+          </div>
+
+          <div class="product-card audio">
+            <picture>
+              <source srcset="Images/AirPods 4.webp" type="image/webp" />
+              <img
+                src="Images/AirPods 4.jpg"
+                alt="AirPods 4"
+                width="302"
+                height="220"
+                style="aspect-ratio: 302/220"
+                loading="lazy"
+              />
+            </picture>
+            <div class="product-info">
+              <h3>AirPods 4</h3>
+              <p><strong>₦</strong>256,000</p>
+            </div>
+            <div class="product-btns">
+              <button class="cart-btn">Add to cart🛒</button>
+            </div>
+          </div>
+
+          <div class="product-card phones">
+            <picture>
+              <source srcset="Images/iphone_air.webp" type="image/webp" />
+              <img
+                src="Images/iphone_air.jpg"
+                alt="iphone Air"
+                width="302"
+                height="220"
+                style="aspect-ratio: 302/220"
+                loading="lazy"
+              />
+            </picture>
+            <div class="product-info">
+              <h3>iPhone Air</h3>
+              <p><strong>₦</strong>2,700,000</p>
+            </div>
+            <div class="product-btns">
+              <button class="cart-btn">Add to cart🛒</button>
+            </div>
+          </div>
+
+          <div class="product-card phones">
+            <picture>
+              <source srcset="Images/Iphone 13.webp" type="image/webp" />
+              <img
+                src="Images/Iphone 13.jpg"
+                alt="iphone 13"
+                width="302"
+                height="220"
+                style="aspect-ratio: 302/220"
+                loading="lazy"
+              />
+            </picture>
+            <div class="product-info">
+              <h3>iPhone 13</h3>
+              <p class="price"><strong>₦</strong>650,000</p>
+            </div>
+            <div class="product-btn">
+              <button class="cart-btn">Add to cart🛒</button>
+            </div>
+          </div>
+
+          <div class="product-card laptops">
+            <picture>
+              <source srcset="Images/Macbook pro.webp" type="image/webp" />
+              <img
+                src="Images/Macbook pro.jpg"
+                alt="Macbook pro"
+                width="302"
+                height="220"
+                style="aspect-ratio: 302/220"
+                loading="lazy"
+              />
+            </picture>
+            <div class="product-info">
+              <h3>Macbook pro</h3>
+              <p class="price"><strong>₦</strong>2,850,000</p>
+            </div>
+            <div class="product-btn">
+              <button class="cart-btn">Add to cart🛒</button>
+            </div>
+          </div>
+
+          <div class="product-card phones">
+            <picture>
+              <source srcset="Images/Iphone 16.webp" type="image/webp" />
+              <img
+                src="Images/Iphone 16.jpg"
+                alt="iphone 16"
+                width="302"
+                height="220"
+                style="aspect-ratio: 302/220"
+                loading="lazy"
+              />
+            </picture>
+            <div class="product-info">
+              <h3>Iphone 16</h3>
+              <p class="price"><strong>₦</strong>1,100,000</p>
+            </div>
+            <div class="product-btn">
+              <button class="cart-btn">Add to cart🛒</button>
+            </div>
+          </div>
+
+          <div class="product-card watch">
+            <picture>
+              <source
+                srcset="Images/Apple Watch Series 11.webp"
+                type="image/webp"
+              />
+              <img
+                src="Images/Apple Watch Series 11.png"
+                alt="Apple Watch Series 11"
+                width="302"
+                height="220"
+                style="aspect-ratio: 302/220"
+                loading="lazy"
+              />
+            </picture>
+            <div class="product-info">
+              <h3>Apple Watch Series 11</h3>
+              <p class="price"><strong>₦</strong>564,000</p>
+            </div>
+            <div class="product-btn">
+              <button class="cart-btn">Add to cart🛒</button>
+            </div>
+          </div>
+
+          <div class="product-card watch">
+            <picture>
+              <source
+                srcset="Images/Apple Watch Ultra 3.webp"
+                type="image/webp"
+              />
+              <img
+                src="Images/Apple Watch Ultra 3.png"
+                alt="Apple Watch Ultra 3"
+                width="302"
+                height="220"
+                style="aspect-ratio: 302/220"
+                loading="lazy"
+              />
+            </picture>
+            <div class="product-info">
+              <h3>Apple Watch Ultra 3</h3>
+              <p class="price"><strong>₦</strong>1,110,000</p>
+            </div>
+            <div class="product-btn">
+              <button class="cart-btn">Add to cart🛒</button>
+            </div>
+          </div>
+
+          <div class="product-card watch">
+            <picture>
+              <source srcset="Images/Apple Watch SE 3.webp" type="image/webp" />
+              <img
+                src="Images/Apple Watch SE 3.png"
+                alt="Apple Watch SE 3"
+                width="302"
+                height="220"
+                style="aspect-ratio: 302/220"
+                loading="lazy"
+              />
+            </picture>
+            <div class="product-info">
+              <h3>Apple Watch SE 3</h3>
+              <p class="price"><strong>₦</strong>360,000</p>
+            </div>
+            <div class="product-btn">
+              <button class="cart-btn">Add to cart🛒</button>
+            </div>
+          </div>
+        </div>
+        <div class="view">
+          <a href="shop.html" target="_blank" class="view-more"
+            >View All Products &rarr;</a
+          >
+        </div>
+      </section>
+
+      <section class="contact-section reveal" id="contact">
+        <div class="contact-container">
+          <div class="contact-info">
+            <h2>Contact NaijaGadgets</h2>
+            <p>We’re here to help you get the best tech deals in Nigeria.</p>
+
+            <div class="info-box">
+              <h4>📍 Address</h4>
+              <p>12 Tech Plaza, Ikeja, Lagos, Nigeria</p>
+            </div>
+
+            <div class="info-box">
+              <h4>📞 Phone</h4>
+              <p>+234 800 123 4567</p>
+            </div>
+
+            <div class="info-box">
+              <h4>📧 Email</h4>
+              <p>support@naijagadgets.com</p>
+            </div>
+
+            <div class="info-box">
+              <h4>🕒 Business Hours</h4>
+              <p>Mon - Sat: 9:00AM - 7:00PM</p>
+            </div>
+          </div>
+
+          <div class="contact-form">
+            <form name="contact" method="POST" data-netlify="true">
+              <input type="hidden" name="form-name" value="contact" />
+              <input type="text" name="name" placeholder="Your Name" required />
+              <input
+                type="email"
+                name="email"
+                placeholder="Your Email"
+                required
+              />
+              <!-- <input type="text" placeholder="Subject" /> -->
+              <label for="inquiry-type" class="sr-only">Inquiry Type</label>
+              <select id="inquiry-type" name="inquiry-type" required>
+                <option value="">Select Inquiry Type</option>
+                <option value="product">Product Inquiry</option>
+                <option value="order">Order Issue</option>
+                <option value="repair">Device Repair</option>
+                <option value="wholesale">Wholesale Purchase</option>
+                <option value="support">Technical Support</option>
+              </select>
+              <textarea
+                name="message"
+                placeholder="Your Message"
+                rows="5"
+                required
+              ></textarea>
+              <button type="submit">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-section reveal">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="#home" class="header-nav">Home</a>
+            <a href="about.html" class="header-nav">About</a>
+            <a href="shop.html" class="header-nav">Shop</a>
+            <a href="#products" class="header-nav">Products</a>
+            <a href="#contact" class="header-nav">Contact</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <address class="contacts">
+            <p class="address">📍 Ikeja, Lagos, Nigeria</p>
+            <p>
+              <a class="number" href="tel:+234 800 123 4567"
+                >📞 +234 800 123 4567</a
+              ><br />
+              <a class="email" href="mailto:support@naijagadgets.com"
+                >📧support@naijagadgets.com</a
+              >
+            </p>
+          </address>
+        </div>
+
+        <div class="footer-col">
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="#" target="_blank" aria-label="Follow us on Facebook">
+              <ion-icon
+                class="social-logo facebook"
+                name="logo-facebook"
+              ></ion-icon>
+            </a>
+            <a href="#" target="_blank" aria-label="Chat with us on WhatsApp">
+              <ion-icon
+                class="social-logo whatsapp"
+                name="logo-whatsapp"
+              ></ion-icon>
+            </a>
+            <a href="#" target="_blank" aria-label="Follow us on Twitter">
+              <ion-icon
+                class="social-logo twitter"
+                name="logo-twitter"
+              ></ion-icon>
+            </a>
+            <a href="#" target="_blank" aria-label="Follow us on TikTok">
+              <ion-icon
+                class="social-logo tiktok"
+                name="logo-tiktok"
+              ></ion-icon>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <p>Get updates on new gadgets & offers.</p>
+          <form
+            class="newsletter"
+            name="newsletter"
+            method="POST"
+            data-netlify="true"
+          >
+            <input type="hidden" name="form-name" value="newsletter" />
+            <input type="email" name="email" placeholder="Your Email" />
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          © <span class="year">2026</span> NaijaGadgets. All Rights Reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script defer src="script.js"></script>
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
